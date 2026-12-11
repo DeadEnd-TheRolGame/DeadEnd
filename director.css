@@ -2,6 +2,7 @@
 .guide-hero h1 { margin-bottom: 1rem; font-size: clamp(3rem, 6vw, 5.5rem); }
 .guide-hero > .wrap > p:not(.eyebrow) { max-width: 670px; color: #c1c6b8; font-size: 1.05rem; }
 .guide-notice { max-width: 800px; margin-top: 2rem; padding: 1rem 1.2rem; border-left: 3px solid var(--accent); background: #10150fd9; color: #c3c9b9; font-size: .85rem; }
+.guide-actions { margin-top: 1.5rem; }
 .guide-layout { display: grid; grid-template-columns: 220px minmax(0, 1fr); gap: 5rem; align-items: start; }
 .guide-sidebar { position: sticky; top: 2rem; padding-top: 4.5rem; }
 .guide-sidebar nav { display: flex; flex-direction: column; gap: .9rem; }

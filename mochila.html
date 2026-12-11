@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10120f">
+  <title>La mochila — Dead End</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="herramientas.css">
+  <script defer src="objetos.js"></script>
+  <script defer src="mochila.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+  <header class="site-header tool-header">
+    <a class="brand" href="index.html" aria-label="Dead End, inicio"><span class="brand-mark" aria-hidden="true">✳</span><span>DEAD<span class="brand-accent">END</span><small>EL JUEGO DE ROL</small></span></a>
+    <nav aria-label="Navegación principal"><a href="index.html">Inicio</a><a href="director.html">Máster</a><a href="creador.html">Crear ficha</a><a href="mochila.html" aria-current="page">Mochila</a></nav>
+  </header>
+  <main id="contenido" class="wrap tool-main">
+    <p class="eyebrow"><span class="status-dot"></span> CATÁLOGO DE SUMINISTROS</p>
+    <h1>LA <em>MOCHILA.</em></h1>
+    <p class="tool-intro">Abre los compartimentos y consulta el equipo, los recursos y los objetos del Manual del Superviviente. La mochila es un catálogo, no un inventario personal.</p>
+    <div class="backpack">
+      <div class="backpack-top"><span aria-hidden="true">✳</span><div><strong>INVENTARIO DE SUPERVIVENCIA</strong><small>DEAD END / SUMINISTROS</small></div><span class="backpack-code" aria-hidden="true">DE—01</span></div>
+      <div class="backpack-inner">
+        <div class="catalog-controls">
+          <label>Buscar objeto<input type="search" id="search" placeholder="Nombre, efecto o categoría"></label>
+          <label>Compartimento<select id="category"><option value="todos">Todos los objetos</option></select></label>
+        </div>
+        <p id="count" class="form-help" aria-live="polite"></p>
+        <noscript><p class="tool-error">El catálogo necesita JavaScript para mostrar los objetos. Actívalo para continuar.</p></noscript>
+        <div id="catalog" class="catalog-grid"></div>
+      </div>
+    </div>
+    <p class="tool-source">Precios, efectos y ejemplos basados en el <a href="doc/DeadEnd_%20Manual%20del%20Superviviente.pdf#page=75">Manual del Superviviente</a>. Cuando no se indica precio se muestra «Sin precio indicado».</p>
+  </main>
+  <footer class="site-footer"><div class="wrap footer-inner"><div class="credits"><p>Dead End © 2026 Álvaro Jiménez Calleja. Contenido bajo <a href="https://creativecommons.org/licenses/by/4.0/deed.es">CC BY 4.0</a>.</p></div><a class="back-top" href="director.html">VOLVER A LA GUÍA ↗</a></div></footer>
+</body>
+</html>

@@ -4,8 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#10120f">
-  <meta name="description" content="Referencia de reglas y preparación para dirigir partidas de Dead End.">
-  <title>Guía de dirección — Dead End</title>
+  <meta name="description" content="Referencia de reglas y preparación para el máster de Dead End.">
+  <title>Guía del máster — Dead End</title>
   <link rel="stylesheet" href="styles.css">
   <link rel="stylesheet" href="director.css">
 </head>
@@ -21,6 +21,8 @@
       <a href="#referencia">Reglas rápidas</a>
       <a href="#aventuras">Aventuras</a>
       <a href="#amenazas">Amenazas</a>
+      <a href="creador.html">Crear ficha</a>
+      <a href="mochila.html">Mochila</a>
     </nav>
     <a class="header-link" href="doc/DeadEnd_%20Manual%20del%20Superviviente.pdf">LEER EL MANUAL <span aria-hidden="true">↗</span></a>
   </header>
@@ -28,10 +30,11 @@
   <main id="contenido">
     <div class="guide-hero">
       <div class="wrap">
-        <p class="eyebrow"><span class="status-dot"></span> RECURSOS PARA QUIEN DIRIGE</p>
-        <h1>GUÍA DE <em>DIRECCIÓN.</em></h1>
+        <p class="eyebrow"><span class="status-dot"></span> RECURSOS PARA EL MÁSTER</p>
+        <h1>GUÍA DEL <em>MÁSTER.</em></h1>
         <p>Una referencia para preparar la partida y resolver las situaciones más frecuentes sin perder el ritmo de la mesa.</p>
-        <div class="guide-notice"><strong>Información para dirección.</strong> Esta página contiene detalles de la ambientación y de las amenazas. La referencia está en desarrollo: las tablas y reglas aún no incorporadas siguen disponibles en el manual.</div>
+        <div class="guide-notice"><strong>Información para el máster.</strong> Esta página contiene detalles de la ambientación y de las amenazas. La referencia está en desarrollo: las tablas y reglas aún no incorporadas siguen disponibles en el manual.</div>
+        <div class="hero-actions guide-actions"><a class="button button-primary" href="creador.html">CREAR UNA FICHA <span aria-hidden="true">↗</span></a><a class="button button-outline" href="mochila.html">EXPLORAR LA MOCHILA <span aria-hidden="true">↗</span></a></div>
       </div>
     </div>
 
@@ -43,9 +46,11 @@
           <a href="#combate">02 / Combate y estados</a>
           <a href="#supervivencia">03 / Supervivencia</a>
           <a href="#expediciones">04 / Expediciones</a>
-          <a href="#aventuras">05 / Preparar la aventura</a>
-          <a href="#amenazas">06 / Amenazas y PNJ</a>
-          <a href="#pendiente">07 / Pendiente</a>
+          <a href="#personajes">05 / Personajes</a>
+          <a href="#recursos">06 / Recursos y equipo</a>
+          <a href="#aventuras">07 / Preparar la aventura</a>
+          <a href="#amenazas">08 / Amenazas y PNJ</a>
+          <a href="#pendiente">09 / Pendiente</a>
         </nav>
       </aside>
 
@@ -66,7 +71,7 @@
               <tbody><tr><td>Trivial</td><td>0</td><td>Fácil</td><td>1</td></tr><tr><td>Con riesgo</td><td>2–3</td><td>Difícil</td><td>4</td></tr><tr><td>Para expertos</td><td>5–7</td><td>Casi imposible</td><td>8–10</td></tr></tbody></table>
           </div>
           <h3>Tiradas enfrentadas</h3>
-          <p>Gana quien obtenga el resultado más alto; en un empate gana quien inició la acción. Si ambos resultados son negativos, falla el atacante. En un ataque con resultado 0 frente a 0 o menos, el atacante puede fallar sin consecuencias o acertar como si tuviera 1 éxito y dar un token al director.</p>
+          <p>Gana quien obtenga el resultado más alto; en un empate gana quien inició la acción. Si ambos resultados son negativos, falla el atacante. En un ataque con resultado 0 frente a 0 o menos, el atacante puede fallar sin consecuencias o acertar como si tuviera 1 éxito y dar un token al máster.</p>
           <div class="rule-note"><strong>Ambigüedad del manual:</strong> la regla general de enfrentamientos (p. 11) favorece al atacante en empates, mientras que la descripción de golpear (p. 30) exige superar la defensa y trata los resultados negativos de otro modo. Acordad cómo resolver estos casos antes de jugar.</div>
           <h3>Esperanza, caos y tokens</h3>
           <ul>
@@ -142,6 +147,21 @@
               <tr><td>5</td><td>Contusión</td><td>No puede relanzar.</td></tr><tr><td>6</td><td>Dolor insoportable</td><td>Desventaja en todas las tiradas.</td></tr>
             </tbody></table>
           </div>
+          <h3>Lesiones · 1d6</h3>
+          <p>Las lesiones tienen efectos permanentes que se aplican de inmediato. Si el resultado 4 o 5 reduce una energía límite que ya es 0, se aplica respectivamente el resultado 2 o 3.</p>
+          <div class="table-wrap" role="region" aria-label="Tabla de lesiones" tabindex="0">
+            <table><thead><tr><th scope="col">d6</th><th scope="col">Lesión</th><th scope="col">Efecto</th></tr></thead><tbody>
+              <tr><td>1</td><td>Agotamiento crónico</td><td>−1 PA máximo.</td></tr>
+              <tr><td>2</td><td>Fatiga permanente</td><td>−1 energía física básica.</td></tr>
+              <tr><td>3</td><td>Agotamiento mental</td><td>−1 energía mental básica.</td></tr>
+              <tr><td>4</td><td>Secuelas físicas</td><td>−1 energía física límite.</td></tr>
+              <tr><td>5</td><td>Trauma psíquico</td><td>−1 energía mental límite.</td></tr>
+              <tr><td>6</td><td>Cicatriz profunda</td><td>Se pierde un espacio máximo de herida.</td></tr>
+            </tbody></table>
+          </div>
+          <h3>Sanación y muerte</h3>
+          <p>Durante un descanso se sana naturalmente 1 herida leve por día; con Voluntad 3 o más se sana una adicional. Los <a href="#recursos-medicos">recursos médicos</a> y algunos rasgos o virtudes también permiten sanar.</p>
+          <p>Cuando se ocupan todos los espacios de herida, el personaje puede recibir una tara aleatoria y sanar 1 herida leve si tiene espacio para taras, una vez por combate. Si pierde de nuevo el espacio recuperado, ya tiene tres taras o no tiene heridas leves que sanar, puede caer inconsciente. En su turno debe gastar todos sus PA en una tirada de Voluntad (3): si la supera, despierta con todos los espacios ocupados; si falla o vuelve a ser herido en ese estado, muere.</p>
           <h3>Cansancio y raciones</h3>
           <p>El cansancio puede surgir por no comer o beber antes de terminar el día, por expediciones y por otras circunstancias. Una ración escasa (2 $) evita el cansancio diario; una media (4 $) reduce 1 punto y una completa (8 $) lo reduce a 0.</p>
           <div class="table-wrap" role="region" aria-label="Tabla de cansancio" tabindex="0"><table><thead><tr><th scope="col">Casillas marcadas</th><th scope="col">Efecto indicado</th></tr></thead><tbody>
@@ -149,7 +169,7 @@
           </tbody></table></div>
           <div class="rule-note">El manual no especifica los efectos para 1, 3 o 9 casillas de cansancio. Decidid en la mesa cómo aplicarlos.</div>
           <h3>Infección</h3>
-          <p>Cuando corresponda robar cartas, se usa una baraja de 10: ocho de «te has salvado» y dos de «infectado». Si sale infección y queda espacio para una tara, el personaje recibe una; si ya tiene tres taras, la transformación avanza durante tres días y el director pasa a controlarlo.</p>
+          <p>Cuando corresponda robar cartas, se usa una baraja de 10: ocho de «te has salvado» y dos de «infectado». Si sale infección y queda espacio para una tara, el personaje recibe una; si ya tiene tres taras, la transformación avanza durante tres días y el máster pasa a controlarlo.</p>
           <div class="rule-note">El manual indica tanto el final como el inicio de una escena de descanso para robar o revelar las cartas. Acordad el momento en la mesa; el texto no lo aclara.</div>
           <a class="source-link" href="doc/DeadEnd_%20Manual%20del%20Superviviente.pdf#page=13">FUENTE: MANUAL, PÁGS. 13–17 Y 37–39 ↗</a>
         </section>
@@ -157,20 +177,124 @@
         <section class="guide-section" id="expediciones">
           <p class="eyebrow"><span class="section-number">04 /</span> FUERA DEL REFUGIO</p>
           <h2>EXPEDICIONES</h2>
-          <p class="lead">Pequeños viajes grupales para conseguir recursos. El grupo y la dirección definen lugares coherentes con la zona, situados a no más de dos horas de viaje.</p>
+          <p class="lead">Pequeños viajes grupales para conseguir recursos. El grupo y el máster definen lugares coherentes con la zona, situados a no más de dos horas de viaje.</p>
           <ol class="steps">
             <li><strong>Localizar.</strong> Cada jugador hace una tirada de Ingenio. Las dos más altas determinan lugares y recursos según la tabla del manual.</li>
-            <li><strong>Establecer el peligro.</strong> La dirección determina el nivel del viaje y del lugar según su descripción o mediante la tabla de peligro.</li>
+            <li><strong>Establecer el peligro.</strong> El máster determina el nivel del viaje y del lugar según su descripción o mediante la tabla de peligro.</li>
             <li><strong>Viajar.</strong> El grupo realiza una tirada de Agilidad a la ida y otra a la vuelta; se usa el resultado más alto de cada tirada grupal para consultar la tabla del camino.</li>
             <li><strong>Buscar.</strong> Por cada búsqueda, tirada grupal de Ingenio: usa el resultado más alto para consultar la tabla del lugar. Si se puede buscar, cada jugador tira 2d6 en la tabla de recursos.</li>
             <li><strong>Agotar el lugar.</strong> Se puede buscar hasta cinco veces; después el lugar queda saqueado.</li>
           </ol>
           <p>La energía puede usarse de la forma habitual en las tiradas del camino y de búsqueda.</p>
-          <a class="source-link" href="doc/DeadEnd_%20Manual%20del%20Superviviente.pdf#page=18">TABLAS COMPLETAS: MANUAL, PÁGS. 18–26 ↗</a>
+          <h3>Resultados del camino</h3>
+          <p>HL significa herida leve. Aplica la columna correspondiente al peligro del trayecto y el resultado más alto de la tirada grupal de Agilidad.</p>
+          <div class="table-wrap" role="region" aria-label="Resultados del camino" tabindex="0">
+            <table><thead><tr><th scope="col">Resultado</th><th scope="col">Seguro</th><th scope="col">Complicado</th><th scope="col">Peligroso</th></tr></thead><tbody>
+              <tr><td>Menos de 0</td><td>Todo el grupo sufre 1 HL.</td><td>Todo el grupo sufre 2 HL.</td><td>Todo el grupo sufre 2 HL.</td></tr>
+              <tr><td>0</td><td>Sin percances.</td><td>El viaje se alarga; sufrís 1 de cansancio.</td><td>El viaje se alarga; sufrís 1 de cansancio y 1 HL.</td></tr>
+              <tr><td>1–2</td><td>Sin percances.</td><td>Dos personas sufren 1 HL.</td><td>Todo el grupo sufre 1 HL.</td></tr>
+              <tr><td>3–4</td><td>Sin percances.</td><td>Sin percances.</td><td>Dos personas sufren 1 HL.</td></tr>
+              <tr><td>5 o más</td><td>Encontráis un recurso útil.</td><td>Sin percances y encontráis un recurso útil.</td><td>Sin percances.</td></tr>
+            </tbody></table>
+          </div>
+          <h3>Resultados de búsqueda</h3>
+          <p>Aplica el resultado más alto de la tirada grupal de Ingenio según el peligro del lugar.</p>
+          <div class="table-wrap" role="region" aria-label="Resultados de búsqueda por peligro" tabindex="0">
+            <table><thead><tr><th scope="col">Resultado</th><th scope="col">Seguro</th><th scope="col">Complicado</th><th scope="col">Peligroso</th></tr></thead><tbody>
+              <tr><td>Menos de 0</td><td>Cuesta encontrar algo; sufrís 1 punto de hambre.</td><td>No buscáis; cuatro personajes sufren 1 HL.</td><td>No buscáis; todos sufren 1 HL.</td></tr>
+              <tr><td>0</td><td>Buscáis sin dificultades.</td><td>Cuesta encontrar algo; sufrís 1 punto de hambre.</td><td>Buscáis, pero sufrís 1 de cansancio y 1 HL.</td></tr>
+              <tr><td>1–2</td><td>Buscáis sin dificultades.</td><td>Buscáis; dos personajes sufren 1 HL cada uno.</td><td>Buscáis; tres personajes sufren 1 HL cada uno.</td></tr>
+              <tr><td>3–4</td><td>Buscáis sin dificultades.</td><td>Buscáis sin dificultades.</td><td>Buscáis sin dificultades.</td></tr>
+              <tr><td>5 o más</td><td>Podéis buscar recursos exhaustivos sin dificultades.</td><td>Podéis buscar recursos exhaustivos sin dificultades.</td><td>Podéis buscar recursos exhaustivos sin dificultades.</td></tr>
+            </tbody></table>
+          </div>
+          <div class="rule-note">El manual usa «hambre» en estos resultados y «cansancio» en otras reglas, sin aclarar aquí su equivalencia. Tampoco define en estas tablas qué son los «recursos exhaustivos»; acordad su aplicación en la mesa.</div>
+          <a class="source-link" href="doc/DeadEnd_%20Manual%20del%20Superviviente.pdf#page=18">FUENTE Y TABLAS DE BOTÍN: MANUAL, PÁGS. 18–25 ↗</a>
+        </section>
+
+        <section class="guide-section" id="personajes">
+          <p class="eyebrow"><span class="section-number">05 /</span> CREAR SUPERVIVIENTES</p>
+          <h2>PERSONAJES</h2>
+          <p class="lead">Comienza con un concepto y un objetivo que conecten al superviviente con la aventura. Después, completa su ficha siguiendo estos pasos.</p>
+          <ol class="steps">
+            <li><strong>Identidad:</strong> anota nombre, edad y un resumen de su historia.</li>
+            <li><strong>Atributos:</strong> reparte 7 puntos entre los seis atributos; ninguno puede superar 3 en este reparto inicial.</li>
+            <li><strong>Puntos de acción:</strong> comienza con 6 PA.</li>
+            <li><strong>Experiencia:</strong> recibe 16 XP más 1 por cada punto de Presencia. De forma opcional, toma una tara aleatoria para obtener 9 XP adicionales durante la creación.</li>
+            <li><strong>Valores derivados:</strong> calcula energía física y mental, heridas y umbral de dolor según los atributos finales.</li>
+            <li><strong>Equipo:</strong> comienza con 25 $, además del dinero obtenido al gastar XP, y compra el equipo.</li>
+          </ol>
+          <h3>Atributos</h3>
+          <div class="table-wrap" role="region" aria-label="Atributos de personaje" tabindex="0">
+            <table><thead><tr><th scope="col">Tipo</th><th scope="col">Atributo</th><th scope="col">Aplicaciones</th></tr></thead><tbody>
+              <tr><td>Físico</td><td>Vigor</td><td>Fuerza y resistencia; ataques cuerpo a cuerpo con armas compatibles.</td></tr>
+              <tr><td>Físico</td><td>Destreza</td><td>Tareas manuales y rapidez; ataques cuerpo a cuerpo con armas compatibles.</td></tr>
+              <tr><td>Físico</td><td>Agilidad</td><td>Acrobacias, esquivar y equilibrio.</td></tr>
+              <tr><td>Mental</td><td>Ingenio</td><td>Resolución de problemas y ataques a distancia.</td></tr>
+              <tr><td>Mental</td><td>Presencia</td><td>Influir, convencer e inspirar.</td></tr>
+              <tr><td>Mental</td><td>Voluntad</td><td>Resistir el dolor y la infección y mantener la determinación.</td></tr>
+            </tbody></table>
+          </div>
+          <h3>Invertir experiencia</h3>
+          <div class="table-wrap" role="region" aria-label="Costes de experiencia" tabindex="0">
+            <table><thead><tr><th scope="col">Mejora</th><th scope="col">Coste</th><th scope="col">Límite</th></tr></thead><tbody>
+              <tr><td>+1 a un atributo</td><td>5 XP</td><td>Máximo 5 por atributo.</td></tr>
+              <tr><td>+1 PA</td><td>5 XP</td><td>Máximo 10 PA.</td></tr>
+              <tr><td>Rasgo o virtud de grado 1 / 2 / 3</td><td>3 / 6 / 9 XP</td><td>Según el rasgo o virtud.</td></tr>
+              <tr><td>4 $ adicionales</td><td>1 XP</td><td>Opción indicada para la creación.</td></tr>
+            </tbody></table>
+          </div>
+          <p>Durante la campaña, la experiencia se aplica en un descanso. Los <a href="#aventuras">hitos grupales</a> son una forma de conseguirla.</p>
+          <a class="source-link" href="doc/DeadEnd_%20Manual%20del%20Superviviente.pdf#page=58">FUENTE: MANUAL, PÁGS. 12–14 Y 58–59 ↗</a>
+        </section>
+
+        <section class="guide-section" id="recursos">
+          <p class="eyebrow"><span class="section-number">06 /</span> INVENTARIO Y SUMINISTROS</p>
+          <h2>RECURSOS Y EQUIPO</h2>
+          <p class="lead">El inventario es narrativo: el grupo y el máster deciden qué cabe y cómo se transporta. Los precios son los indicados en el manual.</p>
+          <h3 id="recursos-medicos">Recursos médicos</h3>
+          <p>En combate se utilizan como acción simple, salvo que el recurso indique lo contrario.</p>
+          <div class="table-wrap" role="region" aria-label="Recursos médicos y costes" tabindex="0">
+            <table><thead><tr><th scope="col">Recurso</th><th scope="col">Efecto</th><th scope="col">Precio</th></tr></thead><tbody>
+              <tr><td>Analgésicos</td><td>Sanan dolor insoportable o contusión y 1 HL.</td><td>5 $</td></tr>
+              <tr><td>Antibiótico</td><td>Sana los estados intoxicado y envenenado y 1 HL.</td><td>5 $</td></tr>
+              <tr><td>Botiquín de primeros auxilios</td><td>Sana todas las heridas leves; solo en descansos.</td><td>10 $</td></tr>
+              <tr><td>Kit médico</td><td>Sana todas las heridas; solo en descansos.</td><td>15 $</td></tr>
+              <tr><td>Tablillas</td><td>Sanan desgarro o fractura y 1 HL.</td><td>5 $</td></tr>
+              <tr><td>Vendas</td><td>Sanan hemorragia o laceración y 1 HL.</td><td>5 $</td></tr>
+            </tbody></table>
+          </div>
+          <h3>Equipo de supervivencia</h3>
+          <div class="table-wrap" role="region" aria-label="Equipo de supervivencia y costes" tabindex="0">
+            <table><thead><tr><th scope="col">Equipo</th><th scope="col">Uso resumido</th><th scope="col">Precio</th></tr></thead><tbody>
+              <tr><td>Bengala</td><td>Ilumina 20 metros durante unos 5 minutos.</td><td>2 $</td></tr>
+              <tr><td>Brújula</td><td>Un éxito adicional en tiradas para orientarse.</td><td>3 $</td></tr>
+              <tr><td>Combustible</td><td>Recarga aparatos que lo necesiten.</td><td>5 $</td></tr>
+              <tr><td>Kit de costura</td><td>Repara refuerzos dañados o rotos con Destreza (3).</td><td>5 $</td></tr>
+              <tr><td>Linterna</td><td>Anula penalizaciones por oscuridad; necesita una pila.</td><td>5 $</td></tr>
+              <tr><td>Manta térmica</td><td>Evita cansancio por frío o calor excesivo.</td><td>5 $</td></tr>
+              <tr><td>Mechero</td><td>Ilumina ligeramente, sin anular penalizaciones por oscuridad.</td><td>3 $</td></tr>
+              <tr><td>Mochila</td><td>Aumenta moderadamente el espacio de inventario.</td><td>10 $</td></tr>
+              <tr><td>Radio portátil</td><td>Permite escuchar emisoras; necesita una pila.</td><td>10 $</td></tr>
+              <tr><td>Riñonera</td><td>Aumenta ligeramente la capacidad de carga.</td><td>5 $</td></tr>
+              <tr><td>Velas</td><td>Anulan penalizaciones por oscuridad; requieren mechero y pueden apagarse con un movimiento brusco.</td><td>1 $</td></tr>
+              <tr><td>Walkie-talkie</td><td>Comunicación con otro a hasta 2 km; necesita dos pilas.</td><td>4 $</td></tr>
+            </tbody></table>
+          </div>
+          <h3>Refuerzos y raciones</h3>
+          <div class="table-wrap" role="region" aria-label="Refuerzos y costes" tabindex="0">
+            <table><thead><tr><th scope="col">Refuerzo</th><th scope="col">Protección</th><th scope="col">Usos</th><th scope="col">Precio</th></tr></thead><tbody>
+              <tr><td>Débil</td><td>Previene heridas leves.</td><td>2</td><td>5 $</td></tr>
+              <tr><td>Robusto</td><td>Previene heridas leves o graves.</td><td>3</td><td>15 $</td></tr>
+              <tr><td>Férreo</td><td>Previene heridas leves, graves o lesiones.</td><td>4</td><td>25 $</td></tr>
+            </tbody></table>
+          </div>
+          <p>Las raciones escasa, media y completa cuestan respectivamente 2 $, 4 $ y 8 $. Sus efectos se recogen en <a href="#supervivencia">supervivencia</a>.</p>
+          <a class="source-link" href="doc/DeadEnd_%20Manual%20del%20Superviviente.pdf#page=75">FUENTE: MANUAL, PÁGS. 75–79 ↗</a>
         </section>
 
         <section class="guide-section" id="aventuras">
-          <p class="eyebrow"><span class="section-number">05 /</span> ANTES DE LA PARTIDA</p>
+          <p class="eyebrow"><span class="section-number">07 /</span> ANTES DE LA PARTIDA</p>
           <h2>PREPARAR LA AVENTURA</h2>
           <p class="lead">Habla con el grupo sobre el tono y sus preferencias. Estas cinco premisas del manual ofrecen distintos equilibrios entre interacción, exploración y combate.</p>
           <div class="table-wrap" role="region" aria-label="Comparación de aventuras" tabindex="0">
@@ -195,7 +319,7 @@
         </section>
 
         <section class="guide-section" id="amenazas">
-          <p class="eyebrow"><span class="section-number">06 /</span> AL OTRO LADO</p>
+          <p class="eyebrow"><span class="section-number">08 /</span> AL OTRO LADO</p>
           <h2>AMENAZAS Y PNJ</h2>
           <h3>Larvados</h3>
           <p>Los larvados no usan energía: lanzan tantos dados como indique el atributo correspondiente. Pueden <strong>convertir neutros o relanzar</strong> tantos dados como su nivel de infección, eligiendo solo una de las dos opciones por tirada. Según la regla general no pueden soportar heridas.</p>
@@ -222,9 +346,9 @@
         </section>
 
         <section class="guide-section pending" id="pendiente">
-          <p class="eyebrow"><span class="section-number">07 /</span> PRÓXIMAS INCORPORACIONES</p>
+          <p class="eyebrow"><span class="section-number">09 /</span> PRÓXIMAS INCORPORACIONES</p>
           <h2>LA GUÍA SIGUE CRECIENDO.</h2>
-          <p>Esta primera referencia aún no sustituye al manual completo. Faltan, entre otros contenidos, las tablas detalladas de expediciones y recursos, creación y progreso de personajes, acciones completas, equipo y fabricación, lesiones, fichas individuales de enemigos y compañeros, y los listados de rasgos, virtudes y taras.</p>
+          <p>Esta referencia aún no sustituye al manual completo. Faltan, entre otros contenidos, las tablas de localización, peligro y botín de expediciones, las reglas completas de acciones, armas y fabricación, los materiales de creación, las fichas individuales de enemigos y compañeros y los listados de rasgos, virtudes y taras.</p>
           <a class="button button-outline" href="doc/DeadEnd_%20Manual%20del%20Superviviente.pdf">ABRIR EL MANUAL COMPLETO <span aria-hidden="true">↗</span></a>
         </section>
       </div>

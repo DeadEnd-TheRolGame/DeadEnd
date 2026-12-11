@@ -82,6 +82,10 @@ h2 span { color: #949b82; }
 .credits p { margin: .2rem 0; }
 .credits a:hover { color: var(--accent); }
 .back-top { color: #adb5a5; font-size: .62rem; font-weight: 800; letter-spacing: .08em; text-decoration: none; white-space: nowrap; }
+@media (max-width: 1100px) {
+  .site-header nav { gap: 1rem; flex-wrap: wrap; justify-content: center; }
+  .header-link { display: none; }
+}
 @media (max-width: 800px) {
   .wrap { width: min(100% - 48px, 1200px); }
   .site-header { min-height: 74px; padding-inline: 24px; }
