@@ -1,0 +1,241 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10120f">
+  <meta name="description" content="Referencia de reglas y preparación para dirigir partidas de Dead End.">
+  <title>Guía de dirección — Dead End</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="director.css">
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Dead End, inicio">
+      <span class="brand-mark" aria-hidden="true">✳</span>
+      <span>DEAD<span class="brand-accent">END</span><small>EL JUEGO DE ROL</small></span>
+    </a>
+    <nav aria-label="Navegación principal">
+      <a href="index.html">Inicio</a>
+      <a href="#referencia">Reglas rápidas</a>
+      <a href="#aventuras">Aventuras</a>
+      <a href="#amenazas">Amenazas</a>
+    </nav>
+    <a class="header-link" href="doc/DeadEnd_%20Manual%20del%20Superviviente.pdf">LEER EL MANUAL <span aria-hidden="true">↗</span></a>
+  </header>
+
+  <main id="contenido">
+    <div class="guide-hero">
+      <div class="wrap">
+        <p class="eyebrow"><span class="status-dot"></span> RECURSOS PARA QUIEN DIRIGE</p>
+        <h1>GUÍA DE <em>DIRECCIÓN.</em></h1>
+        <p>Una referencia para preparar la partida y resolver las situaciones más frecuentes sin perder el ritmo de la mesa.</p>
+        <div class="guide-notice"><strong>Información para dirección.</strong> Esta página contiene detalles de la ambientación y de las amenazas. La referencia está en desarrollo: las tablas y reglas aún no incorporadas siguen disponibles en el manual.</div>
+      </div>
+    </div>
+
+    <div class="guide-layout wrap">
+      <aside class="guide-sidebar">
+        <nav aria-label="Índice de la guía">
+          <p class="eyebrow">EN ESTA GUÍA</p>
+          <a href="#referencia">01 / Reglas rápidas</a>
+          <a href="#combate">02 / Combate y estados</a>
+          <a href="#supervivencia">03 / Supervivencia</a>
+          <a href="#expediciones">04 / Expediciones</a>
+          <a href="#aventuras">05 / Preparar la aventura</a>
+          <a href="#amenazas">06 / Amenazas y PNJ</a>
+          <a href="#pendiente">07 / Pendiente</a>
+        </nav>
+      </aside>
+
+      <div class="guide-content">
+        <section class="guide-section" id="referencia">
+          <p class="eyebrow"><span class="section-number">01 /</span> EN LA MESA</p>
+          <h2>REGLAS RÁPIDAS</h2>
+          <p class="lead">Cuando una acción es incierta y tiene dificultad, pide una tirada. El resultado es la diferencia entre aciertos y fallos.</p>
+          <div class="dice-grid">
+            <div><strong>1–2</strong><span>FALLOS</span></div>
+            <div><strong>3–4</strong><span>NEUTROS</span></div>
+            <div><strong>5–6</strong><span>ACIERTOS</span></div>
+          </div>
+          <p>Se lanzan tantos d6 como energía actual física o mental corresponda. <strong>Aciertos − fallos ≥ dificultad</strong> significa éxito. Por ejemplo, tres aciertos y un fallo dan un resultado de 2.</p>
+          <h3>Dificultades</h3>
+          <div class="table-wrap" role="region" aria-label="Tabla de dificultades" tabindex="0">
+            <table><thead><tr><th scope="col">Dificultad</th><th scope="col">Resultado necesario</th><th scope="col">Dificultad</th><th scope="col">Resultado necesario</th></tr></thead>
+              <tbody><tr><td>Trivial</td><td>0</td><td>Fácil</td><td>1</td></tr><tr><td>Con riesgo</td><td>2–3</td><td>Difícil</td><td>4</td></tr><tr><td>Para expertos</td><td>5–7</td><td>Casi imposible</td><td>8–10</td></tr></tbody></table>
+          </div>
+          <h3>Tiradas enfrentadas</h3>
+          <p>Gana quien obtenga el resultado más alto; en un empate gana quien inició la acción. Si ambos resultados son negativos, falla el atacante. En un ataque con resultado 0 frente a 0 o menos, el atacante puede fallar sin consecuencias o acertar como si tuviera 1 éxito y dar un token al director.</p>
+          <div class="rule-note"><strong>Ambigüedad del manual:</strong> la regla general de enfrentamientos (p. 11) favorece al atacante en empates, mientras que la descripción de golpear (p. 30) exige superar la defensa y trata los resultados negativos de otro modo. Acordad cómo resolver estos casos antes de jugar.</div>
+          <h3>Esperanza, caos y tokens</h3>
+          <ul>
+            <li><strong>Esperanza:</strong> los 1 y 2 también cuentan como aciertos. <strong>Caos:</strong> los 5 y 6 cuentan como fallos. Se acumulan hasta tres dados de cada tipo y pueden contrarrestarse.</li>
+            <li><strong>Token de superviviente:</strong> se consigue al obtener tres aciertos con el mismo número; máximo uno por escena y tres guardados.</li>
+            <li>Gasta un token para convertir un fallo en acierto, convertir dos neutros en aciertos o añadir un acierto. Puedes usar varios y ayudar a aliados.</li>
+          </ul>
+          <a class="source-link" href="doc/DeadEnd_%20Manual%20del%20Superviviente.pdf#page=10">FUENTE: MANUAL, PÁGS. 10–11 Y 16 ↗</a>
+        </section>
+
+        <section class="guide-section" id="combate">
+          <p class="eyebrow"><span class="section-number">02 /</span> ENFRENTAMIENTOS</p>
+          <h2>COMBATE Y ESTADOS</h2>
+          <p class="lead">La iniciativa se organiza por bandos. El bando que ataca primero actúa primero; los restantes se ordenan por mayor Agilidad, número de personajes y, después, humanos antes que larvados.</p>
+          <div class="fact-grid">
+            <div><strong>1 casilla</strong><span>equivale a 2 metros</span></div>
+            <div><strong>1 PA</strong><span>acción simple o movimiento de hasta 2 casillas</span></div>
+            <div><strong>2 PA</strong><span>acción compleja</span></div>
+            <div><strong>6 PA</strong><span>puntos iniciales de un personaje jugador</span></div>
+          </div>
+          <p>El grupo decide el orden de sus personajes al inicio de cada ronda. Guardar PA permite reaccionar fuera del turno; sin una tirada de defensa, el resultado es 0.</p>
+          <h3>Acciones habituales</h3>
+          <div class="table-wrap" role="region" aria-label="Tabla de acciones" tabindex="0">
+            <table><thead><tr><th scope="col">Coste</th><th scope="col">Ejemplos</th></tr></thead><tbody>
+              <tr><td>Simple · 1 PA</td><td>Moverse, esquivar fuera del turno, cambiar un arma accesible, interactuar con el entorno o recuperar aliento.</td></tr>
+              <tr><td>Compleja · 2 PA</td><td>Agarrar, buscar o detectar, disparar, empujar, esconderse, golpear, lanzar un objeto o usar un recurso.</td></tr>
+            </tbody></table>
+          </div>
+          <p><strong>Recuperar aliento / relajar mente:</strong> recupera 1 de energía física o mental, una vez por turno por cada tipo y sin superar la energía límite.</p>
+          <h3>Estados</h3>
+          <p>Se pueden acumular estados distintos, pero no varias copias del mismo estado.</p>
+          <div class="table-wrap" role="region" aria-label="Tabla de estados" tabindex="0">
+            <table><thead><tr><th scope="col">Estado</th><th scope="col">Efecto resumido</th></tr></thead><tbody>
+              <tr><td>Acelerado</td><td>Una casilla más por acción simple de movimiento y la siguiente acción compleja con tirada física cuesta 1 PA menos; termina al realizarla o al acabar el turno.</td></tr>
+              <tr><td>Agarrado</td><td>PA reducidos a 2; ataques contra el objetivo con ventaja. No puede moverse y la acción compleja permitida es intentar liberarse con Vigor o Destreza enfrentados.</td></tr>
+              <tr><td>Cegado / en penumbra</td><td>Desventaja en pruebas relacionadas con la vista.</td></tr>
+              <tr><td>Cortado</td><td>Al final del turno recibe 1 herida leve y termina el estado.</td></tr>
+              <tr><td>Defendido</td><td>La siguiente herida baja un grado; una leve se evita. Después termina el estado.</td></tr>
+              <tr><td>Electrocutado</td><td>Desventaja en Agilidad; el primer movimiento del turno cuesta una acción compleja.</td></tr>
+              <tr><td>Enfocado</td><td>En una acción compleja elegida del turno, obtiene un dado de esperanza por cada dos 6; termina tras la tirada o al final del turno.</td></tr>
+              <tr><td>Envenenado</td><td>Desventaja en tiradas con energía física.</td></tr>
+              <tr><td>Fracturado</td><td>El primer efecto de convertir o relanzar al inicio de cada turno cuesta 1 energía más.</td></tr>
+              <tr><td>Intoxicado</td><td>Desventaja en tiradas con energía mental.</td></tr>
+              <tr><td>Oculto</td><td>Ventaja en el primer ataque mientras no sea detectado; solo se puede intentar ocultarse una vez por turno.</td></tr>
+              <tr><td>Quemado</td><td>Recibe 1 herida leve al inicio del turno de su bando. Apagarse cuesta una acción compleja.</td></tr>
+              <tr><td>Ralentizado</td><td>Moverse cuesta una acción compleja y solo permite avanzar una casilla.</td></tr>
+              <tr><td>Tumbado</td><td>Desventaja en ataques cuerpo a cuerpo y ventaja para quien le golpea; levantarse cuesta una acción compleja y moverse implica estar ralentizado.</td></tr>
+            </tbody></table>
+          </div>
+          <a class="source-link" href="doc/DeadEnd_%20Manual%20del%20Superviviente.pdf#page=27">FUENTE: MANUAL, PÁGS. 27–36 ↗</a>
+        </section>
+
+        <section class="guide-section" id="supervivencia">
+          <p class="eyebrow"><span class="section-number">03 /</span> GESTIÓN Y CONSECUENCIAS</p>
+          <h2>SUPERVIVENCIA</h2>
+          <h3>Energía y descanso</h3>
+          <p>La energía física y mental máximas se calculan por separado: <strong>3 + suma de los atributos</strong> del tipo correspondiente, hasta un máximo de 10. Gastar 1 punto permite convertir neutros en aciertos o relanzar tantos dados como indique el atributo, o soportar una herida leve. En una tirada se puede convertir y relanzar una vez cada uno; soportar puede usarse cada vez que se vaya a recibir una herida leve.</p>
+          <p>La energía básica de 3 no se gasta para estas acciones. En un cambio de escena narrativa se recupera energía hasta la energía límite; terminar un combate no implica por sí mismo un cambio de escena. El descanso recupera toda la energía si se ha comido y bebido ese día.</p>
+          <h3>Heridas y umbral de dolor</h3>
+          <p>Un personaje jugador tiene <strong>6 espacios de herida + Vigor</strong>. El umbral de dolor (UD) comienza en 3 y aumenta en 1 por cada puntuación impar de Voluntad, además de los refuerzos.</p>
+          <div class="table-wrap" role="region" aria-label="Tabla de heridas" tabindex="0">
+            <table><thead><tr><th scope="col">Resultado del ataque que acierta</th><th scope="col">Consecuencia</th></tr></thead><tbody>
+              <tr><td>Menor que el UD</td><td>Una herida leve.</td></tr>
+              <tr><td>Igual o mayor que el UD</td><td>Una herida grave; tira 1d6 en la tabla de heridas graves.</td></tr>
+              <tr><td>El doble del UD o más</td><td>Una herida leve y una lesión. Los PNJ reciben en su lugar una leve y una grave.</td></tr>
+            </tbody></table>
+          </div>
+          <h3>Heridas graves · 1d6</h3>
+          <div class="table-wrap" role="region" aria-label="Tabla de heridas graves" tabindex="0">
+            <table><thead><tr><th scope="col">d6</th><th scope="col">Herida</th><th scope="col">Efecto</th></tr></thead><tbody>
+              <tr><td>1</td><td>Desgarro</td><td>−2 PA, mínimo 2.</td></tr><tr><td>2</td><td>Hemorragia</td><td>Una herida leve cada dos turnos hasta quedarse con una.</td></tr>
+              <tr><td>3</td><td>Laceración</td><td>−2 UD.</td></tr><tr><td>4</td><td>Fractura</td><td>Estado fracturado.</td></tr>
+              <tr><td>5</td><td>Contusión</td><td>No puede relanzar.</td></tr><tr><td>6</td><td>Dolor insoportable</td><td>Desventaja en todas las tiradas.</td></tr>
+            </tbody></table>
+          </div>
+          <h3>Cansancio y raciones</h3>
+          <p>El cansancio puede surgir por no comer o beber antes de terminar el día, por expediciones y por otras circunstancias. Una ración escasa (2 $) evita el cansancio diario; una media (4 $) reduce 1 punto y una completa (8 $) lo reduce a 0.</p>
+          <div class="table-wrap" role="region" aria-label="Tabla de cansancio" tabindex="0"><table><thead><tr><th scope="col">Casillas marcadas</th><th scope="col">Efecto indicado</th></tr></thead><tbody>
+            <tr><td>2</td><td>−1 a la energía física y mental máximas.</td></tr><tr><td>4–5</td><td>Desventaja en todas las tiradas.</td></tr><tr><td>6–8</td><td>Relanzar todos los aciertos y conservar los nuevos resultados.</td></tr><tr><td>10</td><td>Muerte.</td></tr>
+          </tbody></table></div>
+          <div class="rule-note">El manual no especifica los efectos para 1, 3 o 9 casillas de cansancio. Decidid en la mesa cómo aplicarlos.</div>
+          <h3>Infección</h3>
+          <p>Cuando corresponda robar cartas, se usa una baraja de 10: ocho de «te has salvado» y dos de «infectado». Si sale infección y queda espacio para una tara, el personaje recibe una; si ya tiene tres taras, la transformación avanza durante tres días y el director pasa a controlarlo.</p>
+          <div class="rule-note">El manual indica tanto el final como el inicio de una escena de descanso para robar o revelar las cartas. Acordad el momento en la mesa; el texto no lo aclara.</div>
+          <a class="source-link" href="doc/DeadEnd_%20Manual%20del%20Superviviente.pdf#page=13">FUENTE: MANUAL, PÁGS. 13–17 Y 37–39 ↗</a>
+        </section>
+
+        <section class="guide-section" id="expediciones">
+          <p class="eyebrow"><span class="section-number">04 /</span> FUERA DEL REFUGIO</p>
+          <h2>EXPEDICIONES</h2>
+          <p class="lead">Pequeños viajes grupales para conseguir recursos. El grupo y la dirección definen lugares coherentes con la zona, situados a no más de dos horas de viaje.</p>
+          <ol class="steps">
+            <li><strong>Localizar.</strong> Cada jugador hace una tirada de Ingenio. Las dos más altas determinan lugares y recursos según la tabla del manual.</li>
+            <li><strong>Establecer el peligro.</strong> La dirección determina el nivel del viaje y del lugar según su descripción o mediante la tabla de peligro.</li>
+            <li><strong>Viajar.</strong> El grupo realiza una tirada de Agilidad a la ida y otra a la vuelta; se usa el resultado más alto de cada tirada grupal para consultar la tabla del camino.</li>
+            <li><strong>Buscar.</strong> Por cada búsqueda, tirada grupal de Ingenio: usa el resultado más alto para consultar la tabla del lugar. Si se puede buscar, cada jugador tira 2d6 en la tabla de recursos.</li>
+            <li><strong>Agotar el lugar.</strong> Se puede buscar hasta cinco veces; después el lugar queda saqueado.</li>
+          </ol>
+          <p>La energía puede usarse de la forma habitual en las tiradas del camino y de búsqueda.</p>
+          <a class="source-link" href="doc/DeadEnd_%20Manual%20del%20Superviviente.pdf#page=18">TABLAS COMPLETAS: MANUAL, PÁGS. 18–26 ↗</a>
+        </section>
+
+        <section class="guide-section" id="aventuras">
+          <p class="eyebrow"><span class="section-number">05 /</span> ANTES DE LA PARTIDA</p>
+          <h2>PREPARAR LA AVENTURA</h2>
+          <p class="lead">Habla con el grupo sobre el tono y sus preferencias. Estas cinco premisas del manual ofrecen distintos equilibrios entre interacción, exploración y combate.</p>
+          <div class="table-wrap" role="region" aria-label="Comparación de aventuras" tabindex="0">
+            <table><thead><tr><th scope="col">Premisa</th><th scope="col">Interacción</th><th scope="col">Exploración</th><th scope="col">Combate</th></tr></thead><tbody>
+              <tr><td>Gobierno militarizado</td><td>5/5</td><td>4/5</td><td>3/5</td></tr><tr><td>Zona de cuarentena</td><td>3/5</td><td>3/5</td><td>4/5</td></tr>
+              <tr><td>Centro comercial</td><td>2/5</td><td>3/5</td><td>5/5</td></tr><tr><td>Búsqueda por la salvación</td><td>2/5</td><td>5/5</td><td>3/5</td></tr>
+              <tr><td>La base en peligro</td><td>4/5</td><td>2/5</td><td>3/5</td></tr>
+            </tbody></table>
+          </div>
+          <div class="adventure-list">
+            <article><h3>Gobierno militarizado</h3><p>Una ciudad amurallada ofrece seguridad a cambio de racionamiento y control. Los supervivientes tienen motivos para salir o enfrentarse al poder.</p></article>
+            <article><h3>Zona de cuarentena</h3><p>Una ciudad aislada, larvados y facciones rivales obligan al grupo a elegir aliados mientras resiste.</p></article>
+            <article><h3>Centro comercial</h3><p>Un grupo atrapado en un centro comercial debe salir de su escondite para conseguir recursos y rescatar supervivientes.</p></article>
+            <article><h3>La búsqueda por la salvación</h3><p>Un búnker deja de ser seguro y el grupo sale a buscar un nuevo refugio, enfrentándose también a su pasado.</p></article>
+            <article><h3>La base en peligro</h3><p>Defender un asentamiento implica gestionar necesidades, resolver conflictos y decidir a quién acoger.</p></article>
+          </div>
+          <h3>Hitos grupales</h3>
+          <p>El hito es un objetivo compartido acordado según la campaña. Puede cambiar, fallarse o cumplirse antes del final. Al completarlo todo el grupo gana experiencia: <strong>menor: 3 XP; peligroso: 5 XP; épico: 12 XP.</strong> Como regla opcional, se puede dar experiencia al terminar una sesión; se recomiendan como máximo 3 XP.</p>
+          <h3>Tarjetas de campaña <span class="optional">OPCIONAL</span></h3>
+          <p>Justo después de crear personajes, las respuestas de los jugadores pueden aportar secretos, vínculos y lugares a la campaña. Algunos ejemplos: ¿qué temen los larvados?, ¿qué lugar seguro conoces?, ¿quién te debe un favor? o ¿qué error intentas ocultar?</p>
+          <a class="source-link" href="doc/DeadEnd_%20Manual%20del%20Superviviente.pdf#page=82">FUENTE: MANUAL, PÁGS. 59 Y 82–87 ↗</a>
+        </section>
+
+        <section class="guide-section" id="amenazas">
+          <p class="eyebrow"><span class="section-number">06 /</span> AL OTRO LADO</p>
+          <h2>AMENAZAS Y PNJ</h2>
+          <h3>Larvados</h3>
+          <p>Los larvados no usan energía: lanzan tantos dados como indique el atributo correspondiente. Pueden <strong>convertir neutros o relanzar</strong> tantos dados como su nivel de infección, eligiendo solo una de las dos opciones por tirada. Según la regla general no pueden soportar heridas.</p>
+          <div class="adventure-list">
+            <article><h3>Infecciosos</h3><p>Los más comunes. El parásito los consume y utilizan sus cuerpos para alimentarse y propagarse.</p></article>
+            <article><h3>Guardianes</h3><p>Resultado de una metamorfosis; protegen y guían a grupos de infecciosos y pueden formular estrategias.</p></article>
+            <article><h3>Disonantes</h3><p>Seres surgidos de huéspedes de mente fuerte. Actúan por su cuenta y pueden ser inteligentes o incluso hablar.</p></article>
+          </div>
+          <p><strong>Peregrinaciones:</strong> grupos de infecciosos guiados por guardianes se trasladan cuando escasean los posibles huéspedes. <strong>Cunas:</strong> lugares cerrados donde los infecciosos se protegen durante la metamorfosis; pueden contener recursos y guardianes.</p>
+          <h3>Humanos por rango</h3>
+          <p>Los humanos tienen reservas de energía y usos separados dentro y fuera de su turno; los usos se regeneran al inicio de cada ronda. Fuera de combate se regeneran al cambiar de escena.</p>
+          <div class="table-wrap" role="region" aria-label="Tabla de rangos humanos" tabindex="0">
+            <table><thead><tr><th scope="col">Rango</th><th scope="col">Atributos<br>total / máx.</th><th scope="col">Heridas</th><th scope="col">PA</th><th scope="col">Usos de energía</th><th scope="col">Rasgos y virtudes</th></tr></thead><tbody>
+              <tr><td>Secuaz</td><td>5 / 2</td><td>3 + Vigor</td><td>4</td><td>2</td><td>9 puntos</td></tr>
+              <tr><td>Teniente</td><td>7 / 3</td><td>4 + Vigor</td><td>6</td><td>3</td><td>12 puntos</td></tr>
+              <tr><td>Jefe</td><td>10 / 4</td><td>5 + Vigor</td><td>8</td><td>4</td><td>18 puntos</td></tr>
+              <tr><td>Líder</td><td>15 / 5</td><td>5 + Vigor</td><td>10</td><td>5</td><td>22 puntos</td></tr>
+            </tbody></table>
+          </div>
+          <p>Para todos los rangos, el manual indica UD 3 + puntuaciones impares de Voluntad y energía 3 + suma de atributos del tipo correspondiente. Los compañeros usan una ficha simplificada basada en el teniente y no suben de nivel.</p>
+          <div class="rule-note">La descripción de humanos del manual aparece marcada como pendiente de revisión; conviene confirmar sus reglas antes de fijarlas para la campaña.</div>
+          <p><strong>Consejo del manual:</strong> las armas de fuego son potentes; repartir armas y munición con mesura ayuda a mantener la tensión.</p>
+          <a class="source-link" href="doc/DeadEnd_%20Manual%20del%20Superviviente.pdf#page=88">FUENTE: MANUAL, PÁGS. 88–109 ↗</a>
+        </section>
+
+        <section class="guide-section pending" id="pendiente">
+          <p class="eyebrow"><span class="section-number">07 /</span> PRÓXIMAS INCORPORACIONES</p>
+          <h2>LA GUÍA SIGUE CRECIENDO.</h2>
+          <p>Esta primera referencia aún no sustituye al manual completo. Faltan, entre otros contenidos, las tablas detalladas de expediciones y recursos, creación y progreso de personajes, acciones completas, equipo y fabricación, lesiones, fichas individuales de enemigos y compañeros, y los listados de rasgos, virtudes y taras.</p>
+          <a class="button button-outline" href="doc/DeadEnd_%20Manual%20del%20Superviviente.pdf">ABRIR EL MANUAL COMPLETO <span aria-hidden="true">↗</span></a>
+        </section>
+      </div>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">✳</span><span>DEAD<span class="brand-accent">END</span><small>EL JUEGO DE ROL</small></span></a>
+      <div class="credits"><p>Dead End © 2026 Álvaro Jiménez Calleja.</p><p>Contenido del juego bajo <a href="https://creativecommons.org/licenses/by/4.0/deed.es">CC BY 4.0</a>. Basado en el Manual del Superviviente.</p></div>
+      <a class="back-top" href="#contenido">VOLVER ARRIBA ↑</a>
+    </div>
+  </footer>
+</body>
+</html>

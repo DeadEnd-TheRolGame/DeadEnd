@@ -12,4 +12,13 @@
 
 ## Publicación
 
-La raíz del proyecto contiene `index.html` y `styles.css`; basta con abrir `index.html` para una vista local. Para publicar en GitHub Pages, configurar como fuente la rama elegida y la carpeta raíz del repositorio. La carpeta `doc` y el PDF deben publicarse junto a la página para que funcione el enlace al manual.
+La raíz del proyecto contiene `index.html`, `director.html` y sus hojas de estilo; basta con abrir `index.html` para una vista local. Para publicar en GitHub Pages, configurar como fuente la rama elegida y la carpeta raíz del repositorio. La carpeta `doc` y el PDF deben publicarse junto a las páginas para que funcionen los enlaces al manual.
+
+## Segunda etapa: referencia de dirección
+
+- **Objetivo:** avanzar hacia una referencia web que reduzca la necesidad de abrir el manual durante la preparación y la partida. Esta primera entrega es parcial y se identifica como tal en la propia guía.
+- **Separación:** `director.html` reúne contenido para dirección y está enlazada desde la portada. No es una sección privada: cualquier visitante de una web estática puede acceder a ella, igual que al PDF.
+- **Contenido:** se resumen tiradas, combate, estados, supervivencia, expediciones, aventuras y PNJ; se incluyen tablas de uso frecuente, fuentes con páginas y una lista explícita de lo que falta. Las reglas resumidas no alteran las del manual de manera intencionada.
+- **Ambigüedades:** se señalan las discrepancias del manual sobre empates y resultados negativos en combate (páginas 11 y 30), el momento de robar o revelar cartas de infección (página 39), las casillas de cansancio sin efecto especificado (página 17) y la descripción de humanos marcada para revisión (página 99). No se introducen reglas caseras para resolverlas.
+- **Interacción y accesibilidad:** se mantienen HTML y CSS sin dependencias ni JavaScript; el índice utiliza enlaces internos y las tablas anchas se pueden desplazar horizontalmente y enfocar con teclado.
+- **Pendiente:** transcribir y revisar el resto del manual, especialmente las tablas completas de expedición, recursos y equipo, creación y progreso, lesiones, fichas de enemigos y compañeros, rasgos, virtudes y taras. La referencia solo podrá sustituir al PDF cuando se verifique su cobertura y fidelidad.
