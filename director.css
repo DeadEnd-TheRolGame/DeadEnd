@@ -1,5 +1,5 @@
 .guide-hero { padding-block: 5rem; border-bottom: 1px solid var(--line); background: radial-gradient(ellipse at 80% 10%, #363d2c 0, transparent 42%), #191e18; }
-.guide-hero h1 { margin-bottom: 1rem; font-size: clamp(3rem, 6vw, 5.5rem); }
+.guide-hero h1 { margin-bottom: 1rem; font-size: clamp(2.4rem, 6vw, 5rem); }
 .guide-hero > .wrap > p:not(.eyebrow) { max-width: 670px; color: #c1c6b8; font-size: 1.05rem; }
 .guide-notice { max-width: 800px; margin-top: 2rem; padding: 1rem 1.2rem; border-left: 3px solid var(--accent); background: #10150fd9; color: #c3c9b9; font-size: .85rem; }
 .guide-actions { margin-top: 1.5rem; }
@@ -11,7 +11,7 @@
 .guide-sidebar a:hover { color: var(--accent); }
 .guide-content { min-width: 0; }
 .guide-section { padding-block: 4.5rem; border-bottom: 1px solid var(--line); scroll-margin-top: 1rem; }
-.guide-section h2 { margin-bottom: 1.4rem; font-size: clamp(2.4rem, 4vw, 3.6rem); }
+.guide-section h2 { margin-bottom: 1.4rem; font-size: clamp(1.9rem, 3.5vw, 3.1rem); }
 .guide-section h3 { margin: 2rem 0 .75rem; color: #e5e9d8; font-size: 1.5rem; }
 .guide-section p, .guide-section li { color: #bdc3b5; font-size: .93rem; }
 .guide-section p.lead { color: #e0e4d7; font-size: 1.05rem; }
@@ -23,7 +23,7 @@
 .dice-grid, .fact-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1px; margin: 2rem 0; border: 1px solid var(--line); background: var(--line); }
 .fact-grid { grid-template-columns: repeat(4, 1fr); }
 .dice-grid > div, .fact-grid > div { display: flex; flex-direction: column; gap: .3rem; padding: 1.3rem; background: var(--surface); }
-.dice-grid strong { font-family: Impact, "Arial Narrow", Arial, sans-serif; font-size: 2rem; line-height: 1; }
+.dice-grid strong { font-family: Arial, Helvetica, sans-serif; font-size: 2rem; line-height: 1; }
 .dice-grid span { color: var(--accent); font-size: .65rem; font-weight: 800; letter-spacing: .1em; }
 .fact-grid strong { color: var(--accent); font-size: 1rem; }
 .fact-grid span { color: #b6bdad; font-size: .76rem; }
@@ -55,7 +55,7 @@ tbody tr:last-child td { border-bottom: 0; }
   .fact-grid { grid-template-columns: repeat(2, 1fr); }
 }
 @media (max-width: 480px) {
-  .guide-hero h1 { font-size: 3rem; }
+  .guide-hero h1 { font-size: 2.4rem; }
   .dice-grid > div, .fact-grid > div { padding: .8rem; }
   .adventure-list { grid-template-columns: 1fr; }
   th, td { padding: .7rem; }

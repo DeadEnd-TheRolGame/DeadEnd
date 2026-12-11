@@ -18,6 +18,12 @@ const templates = {
   neonato: { name: "Infeccioso neonato", stats: [5, 3, 1, 4, 4, 1, 3, 1, 6], abilities: "Virulento: sus ataques cuerpo a cuerpo con más de 3 aciertos exigen Voluntad (2); si falla, se roba carta de infección.\nAnsia: en el primer ataque contra un enemigo puede convertir dados según las casillas no recorridas.\nMorder: puede cambiar un fallo por un neutro una vez por ataque." }
 };
 const larvaFields = ["attack", "defense", "senses", "wounds", "ud", "infection", "pa-a", "pa-d", "pa-m"];
+const taras = [
+  "Abnegado", "Asmático", "Autoinmune", "Débil", "Déficit de atención",
+  "Despistado", "Hipocondríaco", "Impulsivo", "Lisiado", "Mala vista",
+  "Malos pulmones", "Miedica", "Orgulloso", "Parasitado", "Pesadillas",
+  "Quejica", "Recuerdos dolorosos", "Reflejos lentos", "Refractario", "Torpe"
+];
 const form = byId("creator");
 const sheet = byId("sheet");
 let previousMode = "";
@@ -82,6 +88,7 @@ function updateMode() {
   byId("player-fields").hidden = kind !== "player";
   byId("npc-traits-field").hidden = kind === "player" || larva;
   byId("tara-field").hidden = !byId("tara-enabled").checked;
+  byId("tara-action").hidden = !byId("tara-enabled").checked;
   const rank = currentRank();
   const max = kind === "player" ? 3 : rank.max;
   attributes.forEach(id => { byId(id).max = max; });
@@ -163,7 +170,16 @@ function validate() {
       const spent = upgrades.reduce((a, b) => a + b, 0) * 5 + pa * 5 + money + counts[0] * 3 + counts[1] * 6 + counts[2] * 9;
       if (spent > available) errors.push(`No hay XP suficiente: has gastado ${spent} de ${available}.`);
     }
-    if (byId("tara-enabled").checked && !byId("tara").value.trim()) errors.push("Anota la tara obtenida aleatoriamente antes de sumar sus 9 XP.");
+    if (byId("tara-enabled").checked) {
+      const tara = byId("tara").value.trim();
+      if (!tara) errors.push("Anota la tara obtenida aleatoriamente antes de sumar sus 9 XP.");
+      const index = taras.findIndex(name => name.toLocaleLowerCase("es") === tara.toLocaleLowerCase("es"));
+      if (index !== -1 && validNumbers(base, 0, 3) && validNumbers(upgrades, 0, 5)) {
+        const final = base.map((value, i) => value + upgrades[i]);
+        if (mustRerollTara(index + 1, final)) errors.push("La tara indicada exige repetir la tirada con los valores actuales de energía.");
+      }
+      if (index === 17 && pa > 0) errors.push("La tara Reflejos lentos impide tener más de 6 PA.");
+    }
   }
   return errors;
 }
@@ -217,15 +233,93 @@ form.addEventListener("submit", event => {
   byId("print").hidden = false;
 });
 
-form.addEventListener("input", () => { updateMode(); clearResult(); });
+form.addEventListener("input", event => {
+  if (event.target.id === "tara") byId("tara-roll-result").textContent = "";
+  updateMode();
+  clearResult();
+});
 form.addEventListener("change", event => {
   if (event.target.id === "template") loadTemplate();
   updateMode();
   clearResult();
 });
 form.addEventListener("reset", () => {
-  setTimeout(() => { previousMode = ""; loadTemplate(); updateMode(); clearResult(); }, 0);
+  setTimeout(() => { previousMode = ""; byId("tara-roll-result").textContent = ""; loadTemplate(); updateMode(); clearResult(); }, 0);
 });
 byId("print").addEventListener("click", () => window.print());
+
+function randomAvailable() {
+  return Boolean(window.crypto && typeof window.crypto.getRandomValues === "function");
+}
+
+function rollDie(sides) {
+  const limit = Math.floor(4294967296 / sides) * sides;
+  const value = new Uint32Array(1);
+  do {
+    window.crypto.getRandomValues(value);
+  } while (value[0] >= limit);
+  return value[0] % sides + 1;
+}
+
+function mustRerollTara(number, values) {
+  const physical = Math.min(10, 3 + values[0] + values[1] + values[2]);
+  const mental = Math.min(10, 3 + values[3] + values[4] + values[5]);
+  return (number === 5 && mental === 3) ||
+    (number === 11 && physical === 3) ||
+    ((number === 8 || number === 15) && Math.min(physical, mental) === 3);
+}
+
+byId("dice-form").addEventListener("submit", event => {
+  event.preventDefault();
+  const count = numbers(["dice-count"])[0];
+  const sides = numbers(["dice-sides"])[0];
+  const result = byId("dice-result");
+  if (!Number.isInteger(count) || count < 1 || count > 20 || ![6, 12, 20].includes(sides)) {
+    result.textContent = "Selecciona un dado válido y una cantidad entera entre 1 y 20.";
+    return;
+  }
+  if (!randomAvailable()) {
+    result.textContent = "No se puede tirar: este navegador no ofrece un generador aleatorio compatible.";
+    return;
+  }
+  const rolls = Array.from({ length: count }, () => rollDie(sides));
+  const total = rolls.reduce((sum, value) => sum + value, 0);
+  let summary = `${count}d${sides}: ${rolls.join(", ")}. Suma: ${total}.`;
+  if (sides === 6) {
+    const successes = rolls.filter(value => value >= 5).length;
+    const failures = rolls.filter(value => value <= 2).length;
+    const neutral = count - successes - failures;
+    summary += ` Dados normales: ${successes} aciertos, ${failures} fallos y ${neutral} neutros; resultado: ${successes - failures}. No incluye dados de esperanza ni de caos.`;
+  }
+  result.textContent = summary;
+});
+
+byId("roll-tara").addEventListener("click", () => {
+  const result = byId("tara-roll-result");
+  const base = numbers(attributes);
+  const upgrades = numbers(attributes.map(id => `up-${id}`));
+  if (!validNumbers(base, 0, 3) || base.reduce((sum, value) => sum + value, 0) !== 7 ||
+      !validNumbers(upgrades, 0, 5) || base.some((value, index) => value + upgrades[index] > 5)) {
+    result.textContent = "Antes de tirar, reparte los 7 puntos y comprueba los límites de atributos y mejoras.";
+    return;
+  }
+  if (!randomAvailable()) {
+    result.textContent = "No se puede tirar: este navegador no ofrece un generador aleatorio compatible.";
+    return;
+  }
+  const values = base.map((value, index) => value + upgrades[index]);
+  const rolls = [];
+  let number;
+  do {
+    number = rollDie(20);
+    rolls.push(number);
+  } while (mustRerollTara(number, values));
+  byId("tara").value = taras[number - 1];
+  byId("tara").dispatchEvent(new Event("input", { bubbles: true }));
+  result.textContent = `1d20: ${rolls.join(", ")}. Tara: ${taras[number - 1]}.` +
+    (rolls.length > 1 ? " Se repitió la tirada según las condiciones del manual." : "") +
+    (number === 18 ? " Esta tara limita los PA a 6." : "");
+});
+
 loadTemplate();
 updateMode();

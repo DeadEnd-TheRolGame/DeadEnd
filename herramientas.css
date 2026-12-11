@@ -1,6 +1,6 @@
 .tool-header nav a[aria-current="page"] { color: var(--accent); }
 .tool-main { padding-block: 4.5rem 6rem; }
-.tool-main h1 { font-size: clamp(3rem, 6vw, 5.5rem); }
+.tool-main h1 { font-size: clamp(2.4rem, 6vw, 5rem); }
 .tool-intro { max-width: 700px; color: #bdc3b5; font-size: 1.05rem; }
 .tool-notice { max-width: 850px; margin: 2rem 0; padding: 1rem 1.2rem; border-left: 3px solid var(--accent); background: #1b2019; color: #c7cebd; font-size: .88rem; }
 .creator-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(260px, .7fr); gap: 1.5rem; align-items: start; }
@@ -40,6 +40,16 @@ button.button-outline { background: transparent; }
 .object-card p { color: #c0c9b8; font-size: .83rem; }
 .object-category { color: var(--accent); font-size: .6rem; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; }
 .object-price { margin-top: auto; padding-top: .8rem; border-top: 1px solid #3b4635; color: #d6dfca; font-size: .73rem; font-weight: 700; }
+.dice-dock { position: fixed; z-index: 5; right: 1rem; bottom: 1rem; border: 1px solid #87936c; background: #191f18; box-shadow: 0 .5rem 2rem #0009; }
+.dice-dock[open] { width: min(320px, calc(100% - 2rem)); }
+.dice-dock summary { padding: .9rem 1rem; color: #14170e; background: var(--accent); cursor: pointer; font-weight: 700; }
+.dice-dock summary:focus-visible { outline: 2px solid #fff; outline-offset: -4px; }
+.dice-body { max-height: min(65vh, 500px); overflow-y: auto; padding: 1rem; }
+.dice-body label { margin-bottom: .8rem; }
+.dice-body p { margin: .8rem 0 0; color: #e8e8dc; font-size: .9rem; overflow-wrap: anywhere; }
+.dice-body .button { width: 100%; }
+.tara-action { margin: 0 0 1rem; }
+.tara-action p { margin: .6rem 0 0; }
 @media (max-width: 800px) {
   .tool-header nav { gap: 1rem; flex-wrap: wrap; }
   .creator-grid { grid-template-columns: 1fr; }
@@ -56,7 +66,7 @@ button.button-outline { background: transparent; }
 }
 @media print {
   body { background: white; color: black; }
-  .site-header, .skip-link, .tool-main > p, .tool-main > h1, .tool-notice, .creator-grid > div, .site-footer, #print { display: none !important; }
+  .site-header, .skip-link, .tool-main > p, .tool-main > h1, .tool-notice, .creator-grid > div, .site-footer, #print, .dice-dock { display: none !important; }
   .tool-main { width: 100%; padding: 0; }
   .creator-grid { display: block; }
   .sheet-panel { position: static; border: 0; background: white; color: black; }

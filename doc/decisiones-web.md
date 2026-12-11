@@ -36,3 +36,10 @@ La raíz del proyecto contiene `index.html`, `director.html` y sus hojas de esti
 - **Persistencia:** no hay cuenta, servidor ni guardado automático. La ficha generada puede imprimirse o guardarse como PDF desde el navegador; cambiar los campos exige volver a generarla.
 - **Mochila:** `mochila.html` es un catálogo visual y filtrable, no un inventario editable. Incluye las categorías de recursos y costes, accesorios, objetos improvisados y ejemplos de equipo y armas del manual; no inventa precios para los ejemplos sin precio.
 - **Implementación:** HTML, CSS y JavaScript locales, sin dependencias ni servicios externos. La búsqueda ignora mayúsculas y tildes; las rutas siguen siendo relativas para GitHub Pages.
+
+## Quinta etapa: legibilidad y dados
+
+- **Legibilidad:** se sustituyen los títulos comprimidos en mayúsculas por tipografía sin condensar y texto en formato de oración. Se amplían el interlineado y el tamaño de algunas etiquetas, manteniendo la estética oscura.
+- **Tiradas:** el creador dispone de un lanzador accesible durante toda la edición, con 1–20 dados de 6, 12 o 20 caras. El límite de cantidad es de la interfaz, no una regla del manual. Los d6 muestran también aciertos, fallos y neutros de dados normales, sin aplicar esperanza ni caos.
+- **Taras:** el manual indica selección aleatoria (páginas 73–74). Se ofrece una tirada de 1d20 que rellena la tara y repite automáticamente los resultados incompatibles con la energía actual, según la tabla; también se comprueba el límite de PA de Reflejos lentos. Los efectos completos siguen consultándose en el manual.
+- **Aleatoriedad:** las tiradas se generan localmente con `crypto.getRandomValues`; si no está disponible, se muestra un error. No requieren servidor ni modifican la ficha sin una acción explícita del usuario.
